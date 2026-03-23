@@ -8,7 +8,7 @@ import Home from "./pages/Home";
 import Universities from "./pages/Universities";
 import UniversityDetail from "./pages/UniversityDetail";
 import HowItWorksPage from "./pages/HowItWorksPage";
-import Login from "./pages/login";
+import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
 import Register from "./pages/Register";
 import AboutUsPage from "./pages/AboutUsPage";
