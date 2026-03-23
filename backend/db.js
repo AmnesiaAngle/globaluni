@@ -2,9 +2,9 @@ const mysql = require("mysql2");
 
 const db = mysql.createConnection({
     host: "localhost",
-    user: "root",
-    password: "",
-    database: "test1",
+    user: "if0_41461270",
+    password: "DZOoy0MsNuXvr",
+    database: "globaluni",
 });
 
 db.connect((err) => {
